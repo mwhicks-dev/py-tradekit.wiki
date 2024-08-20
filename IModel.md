@@ -4,7 +4,7 @@ The `IModel` interface simply generates a tuple of trade signals. This component
 
 |SignalDto|
 |---|
-|ticker: str<br/>action: Action<br/>contract: Contract<br/>time: datetime|
+|ticker: str<br/>amount: int<br/>action: Action<br/>contract: Contract<br/>time: datetime|
 
 `Action` and `Contract` are enumerations:
 
