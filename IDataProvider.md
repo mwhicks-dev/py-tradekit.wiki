@@ -10,11 +10,11 @@ The `IDataProvider` interface is the name given to a data provider implementatio
 |---|
 |ticker: str<br/>time: datetime<br/>value: Decimal|
 
-|HistoricQuery|
+|HistoricalQuery|
 |---|
 |ticker: str<br/>grain: str<br/>start: datetime<br/>end: datetime|
 
-|HistoricValueDto|
+|HistoricalDataDto|
 |---|
 |ticker: str<br/>start: datetime<br/>end: datetime<br/>low: Decimal<br/>high: Decimal|
 
